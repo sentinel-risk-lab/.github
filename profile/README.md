@@ -1,6 +1,6 @@
-# Sentinel Group
+# ZARVADON
 
-Tools for people who trade their own money, published with the tests they fail.
+ZARVADON builds multi-agent AI systems for companies, individuals and institutions. These are the tools we publish for people who trade their own money, with the tests they fail.
 
 **BACKTEST-LIAR** — a lie detector for trading strategies. A shuffle test, 1,000 rebuilt markets, a look-ahead probe, and one score from 0 to 100 that tells you whether a backtest is evidence or a story about the past. The fitted bot it ships with scores 77/100, overfitted. The honest one scores 0.
 
